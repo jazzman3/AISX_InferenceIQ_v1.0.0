@@ -1,0 +1,37 @@
+{
+  "backends": [
+    {
+      "name": "demo-fast",
+      "model": "fixture-fast",
+      "revision": "1",
+      "kind": "mock",
+      "tier": "economy",
+      "precision": "mock",
+      "mock_delay_ms": 25,
+      "input_per_million": 0,
+      "output_per_million": 0
+    },
+    {
+      "name": "demo-quality",
+      "model": "fixture-quality",
+      "revision": "1",
+      "kind": "mock",
+      "tier": "quality",
+      "precision": "mock",
+      "mock_delay_ms": 55,
+      "input_per_million": 0,
+      "output_per_million": 0
+    },
+    {
+      "name": "demo-spare",
+      "model": "fixture-spare",
+      "revision": "1",
+      "kind": "mock",
+      "tier": "economy",
+      "precision": "mock",
+      "mock_delay_ms": 40,
+      "input_per_million": 0,
+      "output_per_million": 0
+    }
+  ]
+}

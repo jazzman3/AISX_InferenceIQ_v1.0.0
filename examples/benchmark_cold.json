@@ -1,0 +1,801 @@
+{
+  "requests": 60,
+  "successes": 60,
+  "errors": 0,
+  "concurrency": 4,
+  "elapsed_seconds": 0.5793,
+  "successful_rps": 103.58,
+  "p50_ms": 34.33,
+  "p95_ms": 49.127,
+  "p99_ms": 51.919,
+  "cache_hits": 0,
+  "backend_output_tokens_per_second": 621.483,
+  "unknown_cost_successes": 0,
+  "known_estimated_token_cost_usd": 0,
+  "synthetic_backend_successes": 60,
+  "status_counts": {
+    "200": 60
+  },
+  "rows": [
+    {
+      "status": 200,
+      "client_ms": 31.772928000464162,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 51.918965999902866,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 34.796375000041735,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 50.733453999782796,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 32.34302599958028,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 29.774515999633877,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 48.67974500029959,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 49.12738100028946,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 34.52465600003052,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 34.271999999873515,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 32.85989400046674,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 49.0948569995453,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 47.80795399983617,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 30.96714100047393,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 32.863630000065314,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 31.72830099993007,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 47.373106999657466,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 46.98350799935724,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 33.84077400005481,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 33.64781700020103,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 36.28248400036682,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 48.766167999929166,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 34.21074200014118,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 47.42132899991702,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 32.00955099964631,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 31.50800499952311,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 45.6224330000623,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 45.01282699948206,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 31.05458899972291,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 30.602347000240115,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 31.94345700012491,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 48.20131899941771,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 29.55783900051756,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 44.82570299933286,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 29.908070000601583,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 30.085243999565137,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 48.319223999897076,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 46.98525099956896,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 30.151357000249845,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 28.798436000215588,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 35.38423300051363,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 47.021930000482826,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 37.25241099982668,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 50.395045000186656,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 30.771128999731445,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 28.527524000310223,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 44.310633999884885,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 46.83821700018598,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 30.43133899973327,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 27.80362100020284,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 43.88903000017308,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 32.07985499921051,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 31.819278000511986,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 45.20227899956808,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 31.016457999612612,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 29.09451000050467,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 44.79507799987914,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 46.72966999987693,
+      "backend": "demo-spare",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 35.3770629999417,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 34.32964600051491,
+      "backend": "demo-fast",
+      "cache": "off",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 6,
+        "source": "mock_estimate"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    }
+  ]
+}

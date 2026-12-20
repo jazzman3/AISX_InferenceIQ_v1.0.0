@@ -1,0 +1,40 @@
+{
+  "backends": [
+    {
+      "name": "gpu-economy",
+      "model": "aisx-4bit",
+      "revision": "REPLACE_WITH_IMMUTABLE_CHECKPOINT",
+      "kind": "openai",
+      "endpoint": "http://127.0.0.1:8001/v1",
+      "key_env": "VLLM_ECONOMY_KEY",
+      "tier": "economy",
+      "precision": "int4",
+      "context_chars": 12000,
+      "max_output": 512
+    },
+    {
+      "name": "gpu-quality",
+      "model": "aisx-bf16",
+      "revision": "REPLACE_WITH_IMMUTABLE_CHECKPOINT",
+      "kind": "openai",
+      "endpoint": "http://127.0.0.1:8002/v1",
+      "key_env": "VLLM_QUALITY_KEY",
+      "tier": "quality",
+      "precision": "bf16",
+      "context_chars": 12000,
+      "max_output": 512
+    },
+    {
+      "name": "gpu-economy-int8",
+      "model": "aisx-8bit",
+      "revision": "REPLACE_WITH_IMMUTABLE_CHECKPOINT",
+      "kind": "openai",
+      "endpoint": "http://127.0.0.1:8003/v1",
+      "key_env": "VLLM_INT8_KEY",
+      "tier": "economy",
+      "precision": "int8",
+      "context_chars": 12000,
+      "max_output": 512
+    }
+  ]
+}

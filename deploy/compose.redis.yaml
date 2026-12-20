@@ -1,0 +1,13 @@
+services:
+  gateway:
+    environment:
+      - INFERENCEIQ_REDIS_URL=redis://redis:6379/0
+    depends_on: [redis]
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server","--save","","--appendonly","no","--maxmemory","128mb","--maxmemory-policy","allkeys-lru"]
+    # No host port. Local demo only; use TLS/auth managed Redis for production.
+    read_only: true
+    tmpfs: ["/data","/tmp"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]

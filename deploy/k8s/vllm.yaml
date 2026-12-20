@@ -1,0 +1,42 @@
+# Example GPU worker; replace image digest and snapshot path; PVC must exist.
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: inference-vllm}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: inference-vllm}
+  template:
+    metadata:
+      labels: {app: inference-vllm}
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - name: vllm
+        image: vllm/vllm-openai:REPLACE
+        args: ["--model","/models/approved-snapshot","--served-model-name","aisx-4bit","--quantization","bitsandbytes","--dtype","half","--max-model-len","4096","--max-num-seqs","16","--gpu-memory-utilization","0.85"]
+        env:
+        - name: VLLM_API_KEY
+          valueFrom: {secretKeyRef: {name: inferenceiq-secrets, key: VLLM_ECONOMY_KEY}}
+        ports: [{containerPort: 8000}]
+        resources:
+          requests: {cpu: "2", memory: "8Gi"}
+          limits: {nvidia.com/gpu: 1, memory: "24Gi"}
+        startupProbe: {httpGet: {path: /health, port: 8000}, failureThreshold: 90, periodSeconds: 10}
+        readinessProbe: {httpGet: {path: /health, port: 8000}, periodSeconds: 5}
+        volumeMounts:
+        - {name: models, mountPath: /models, readOnly: true}
+        - {name: shm, mountPath: /dev/shm}
+      volumes:
+      - name: models
+        persistentVolumeClaim: {claimName: approved-models}
+      - name: shm
+        emptyDir: {medium: Memory, sizeLimit: 2Gi}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: inference-vllm}
+spec:
+  type: ClusterIP
+  selector: {app: inference-vllm}
+  ports: [{port: 8000, targetPort: 8000}]

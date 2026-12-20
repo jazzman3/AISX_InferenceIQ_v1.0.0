@@ -1,0 +1,801 @@
+{
+  "requests": 60,
+  "successes": 60,
+  "errors": 0,
+  "concurrency": 4,
+  "elapsed_seconds": 0.1092,
+  "successful_rps": 549.492,
+  "p50_ms": 6.044,
+  "p95_ms": 13.332,
+  "p99_ms": 18.258,
+  "cache_hits": 60,
+  "backend_output_tokens_per_second": 0.0,
+  "unknown_cost_successes": 0,
+  "known_estimated_token_cost_usd": 0,
+  "synthetic_backend_successes": 60,
+  "status_counts": {
+    "200": 60
+  },
+  "rows": [
+    {
+      "status": 200,
+      "client_ms": 5.207772999710869,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 18.257500999425247,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 16.421731999798794,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 16.07919299931382,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 13.33238999995956,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 7.544387000052666,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 10.627700999975787,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 7.636784000169428,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 8.945479000431078,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 6.2002579998079455,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.1140030000169645,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.76108400036901,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 4.954103999807558,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 7.275865999872622,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 8.44658599999093,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 8.876115000020945,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 9.688963999906264,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 7.124951999685436,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 10.618020000038086,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 8.14697699934186,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.866546999641287,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 6.044120999831648,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 4.625386999578041,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 6.332653999379545,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 8.140040999933262,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 6.330612000056135,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 6.009412999446795,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.729287000576733,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.43125400054123,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.288391999783926,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.089656000563991,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 4.337898999438039,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 4.489163000471308,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 4.803090000677912,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.7286259998363676,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 7.3933010007749544,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 6.975940999836894,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.436442000245734,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 4.63571199998114,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.575157999373914,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 6.463208999775816,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 8.47057400005724,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 6.9905330001347465,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 7.304560000193305,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 6.077605000427866,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 6.317111000498699,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 6.620932000259927,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 4.407052000715339,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.508288999408251,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 4.571254999973462,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 7.735569000033138,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.509290000190958,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 7.190178999735508,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.918117999499373,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.322962999343872,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 5.211607999626722,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 4.770081999595277,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 4.954564999934519,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 3.5203529996579164,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    },
+    {
+      "status": 200,
+      "client_ms": 4.134615999646485,
+      "backend": "demo-fast",
+      "cache": "exact",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "source": "cache"
+      },
+      "cost": 0.0,
+      "synthetic": true
+    }
+  ]
+}

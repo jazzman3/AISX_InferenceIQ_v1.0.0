@@ -1,0 +1,61 @@
+# Staging template. Replace image with reviewed digest; create secret and config.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: inferenceiq
+spec:
+  replicas: 1
+  strategy: {type: Recreate}
+  selector:
+    matchLabels: {app: inferenceiq}
+  template:
+    metadata:
+      labels: {app: inferenceiq}
+    spec:
+      automountServiceAccountToken: false
+      securityContext: {runAsNonRoot: true, runAsUser: 10001, fsGroup: 10001}
+      containers:
+      - name: gateway
+        image: registry.example/inferenceiq:REPLACE
+        ports: [{containerPort: 8000}]
+        envFrom:
+        - secretRef: {name: inferenceiq-secrets}
+        env:
+        - {name: INFERENCEIQ_CONFIG, value: /etc/inferenceiq/config.json}
+        - {name: INFERENCEIQ_DB, value: /app/state/inferenceiq.db}
+        securityContext:
+          allowPrivilegeEscalation: false
+          readOnlyRootFilesystem: true
+          capabilities: {drop: ["ALL"]}
+        resources:
+          requests: {cpu: "250m", memory: "256Mi"}
+          limits: {cpu: "2", memory: "1Gi"}
+        readinessProbe: {httpGet: {path: /ready, port: 8000}, periodSeconds: 5}
+        livenessProbe: {httpGet: {path: /health, port: 8000}, periodSeconds: 10}
+        volumeMounts:
+        - {name: state, mountPath: /app/state}
+        - {name: config, mountPath: /etc/inferenceiq, readOnly: true}
+        - {name: tmp, mountPath: /tmp}
+      volumes:
+      - name: state
+        persistentVolumeClaim: {claimName: inferenceiq-state}
+      - name: config
+        configMap: {name: inferenceiq-config}
+      - name: tmp
+        emptyDir: {}
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: {name: inferenceiq-state}
+spec:
+  accessModes: ["ReadWriteOnce"]
+  resources:
+    requests: {storage: 2Gi}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: inferenceiq}
+spec:
+  type: ClusterIP
+  selector: {app: inferenceiq}
+  ports: [{port: 8000, targetPort: 8000}]
